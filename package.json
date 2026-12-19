@@ -1,6 +1,6 @@
 {
   "name": "cart-cop",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Install the Cart Cop skill for Claude. Makes you defend a purchase before it approves one, instead of cheering you on.",
   "keywords": [
     "claude",
@@ -19,7 +19,7 @@
   },
   "files": [
     "bin/",
-    "skills/cart-cop.skill",
+    "skills/",
     "README.md",
     "LICENSE"
   ],
